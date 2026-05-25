@@ -1,0 +1,6 @@
+{
+  "name": "Walkie Talkie",
+  "description": "Un walkie talkie simple que funciona en segundo plano mediante red local Wi-Fi con inicio de sesión de Google y un PIN de transmisión.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
